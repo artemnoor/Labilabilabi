@@ -1,0 +1,7 @@
+{
+  "name": "andromeda-coursework",
+  "private": true,
+  "scripts": {
+    "web:xhr": "node serve-web.mjs xhr"
+  }
+}
