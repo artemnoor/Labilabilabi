@@ -1,0 +1,3 @@
+[submodule "andromeda"]
+	path = andromeda
+	url = https://github.com/artemnoor/andromeda-bmstu-monorepo.git
